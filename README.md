@@ -94,38 +94,6 @@
 
 <div align="center">
 
-## 🚀 Featured Projects
-
-</div>
-
-### 🏠 HomiCare – Hourly Home Help Marketplace
-
-A two-sided marketplace connecting households with verified home-help professionals, including babysitters, elder caregivers, cooks, and house helpers.
-
-**Tech:** Next.js, TypeScript, Prisma, Full-Stack Development.
-
-### 🌊 Advanced Oil Spill Detection
-
-An AI-powered satellite image classification project using Transfer Learning to detect oil spills, with explainability and uncertainty estimation.
-
-**Tech:** Python, TensorFlow, MobileNetV2, Grad-CAM, MC Dropout, Streamlit.
-
-### 🧪 ISTC Website & Seat Allocation Portal
-
-Worked on website development during my CSIR internship and explored full-stack development through an ISTC seat allocation portal.
-
-**Tech:** Next.js, TypeScript, Prisma, Web Development.
-
-### 🏥 HealthEase – Healthcare Appointment Platform
-
-A full-stack healthcare application concept for managing patient appointments, doctors, departments, and payments.
-
-**Tech:** Node.js, Express.js, MySQL, REST APIs.
-
----
-
-<div align="center">
-
 ## 🔬 Research & Experience
 
 </div>
@@ -152,7 +120,7 @@ A full-stack healthcare application concept for managing patient appointments, d
   <a href="https://www.hackerrank.com/profile/jj5748" target="_blank">
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
   </a>
-  <a href="mailto:work.jainish@gmail.com">
+  <a href="mailto:work.jainishjain@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
